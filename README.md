@@ -15,9 +15,11 @@ npm run preview  # پیش‌نمایش بیلد
 
 با هر push روی شاخه `main`، ورک‌فلو `.github/workflows/deploy.yml` پروژه را build کرده و روی GitHub Pages منتشر می‌کند:
 
-- آدرس سایت: `https://livaitestor.github.io/Portfolio/`
+- آدرس سایت: `https://nimahajimazdarani.ir/`
+- دامنه سفارشی از طریق فایل `public/CNAME` و تنظیمات Pages ریپو ست می‌شه.
 - در تنظیمات Pages ریپو، Source باید روی **GitHub Actions** باشد.
-- `base` در `vite.config.ts` باید با نام ریپو (`/Portfolio/`) هماهنگ باشد.
+- چون سایت روی دامنه اصلی (root) سرو می‌شه، `base` در `vite.config.ts` روی `"/"` تنظیم شده.
+- رکوردهای DNS دامنه باید به GitHub Pages اشاره کنن (A روی `185.199.108.153` تا `185.199.111.153` و CNAME برای `www` روی `livaitestor.github.io`).
 
 ## ساختار داینامیک (src/data/)
 
