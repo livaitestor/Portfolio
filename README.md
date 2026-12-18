@@ -11,6 +11,14 @@ npm run build    # بیلد پروداکشن در dist/
 npm run preview  # پیش‌نمایش بیلد
 ```
 
+## استقرار روی GitHub Pages
+
+با هر push روی شاخه `main`، ورک‌فلو `.github/workflows/deploy.yml` پروژه را build کرده و روی GitHub Pages منتشر می‌کند:
+
+- آدرس سایت: `https://livaitestor.github.io/Portfolio/`
+- در تنظیمات Pages ریپو، Source باید روی **GitHub Actions** باشد.
+- `base` در `vite.config.ts` باید با نام ریپو (`/Portfolio/`) هماهنگ باشد.
+
 ## ساختار داینامیک (src/data/)
 
 هر بخش سایت یه فایل JSON داره — ویرایش همون فایل = تغییر محتوای سایت:
